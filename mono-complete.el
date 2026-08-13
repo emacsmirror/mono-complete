@@ -846,7 +846,7 @@ Argument STATE is the result of `mono-complete--preview-state-from-overlay'."
 ;;;###autoload
 (defun mono-complete-expand-or-fallback ()
   "Expand the completion, return non-nil on success.
-Otherwise run `mono-complete-callback-fn' and return its result."
+Otherwise run `mono-complete-fallback-command' and return its result."
   (declare (important-return-value nil))
   (interactive)
   (when (mono-complete--interactive-or-non-literal-input)
