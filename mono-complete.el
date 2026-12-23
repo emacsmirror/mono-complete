@@ -19,6 +19,10 @@
 
 ;;; Code:
 
+;; For `string-remove-prefix'.
+(eval-when-compile
+  (require 'subr-x))
+
 
 ;; ---------------------------------------------------------------------------
 ;; Custom Variables
